@@ -132,7 +132,7 @@ lzf_compress (const void *const in_data, unsigned int in_len,
     return 0;
 
 #if INIT_HTAB
-  memset (htab, 0, sizeof (htab));
+  memset (htab, 0, sizeof (LZF_STATE));
 #endif
 
   lit = 0; op++; /* start run */

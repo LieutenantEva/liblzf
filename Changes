@@ -2,6 +2,7 @@
 TODO: try unaligned copy again in decompressor
 TODO: allow size-optimised binaries by avoiding unrolling
 TODO: implement lzf_c_best in lzf.
+TODO: undefined unaligned access
 
 3.8 (unreleased)
 	- support a state arg for lzf_c_best.

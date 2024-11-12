@@ -76,10 +76,11 @@
 #endif
 
 /*
- * Unconditionally aligning does not cost very much, so do it if unsure
+ * Unconditionally aligning does not cost very much, so do it if unsure.
+ * Unaligned accesses are not safe even on x86, so disable by default.
  */
 #ifndef STRICT_ALIGN
-# define STRICT_ALIGN !(defined(__i386) || defined (__amd64))
+# define STRICT_ALIGN 0 /* was: # !(defined(__i386) || defined (__amd64)) */
 #endif
 
 /*
